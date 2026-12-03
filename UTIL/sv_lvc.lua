@@ -104,9 +104,9 @@ CreateThread( function()
 		end)
 	end
 	Wait(1000)
-	-- GitHub does not always answer in time. With no answer, treat the installed version as the latest, so the comparisons below have something to compare.
-	repo_version = repo_version or curr_version
-	repo_beta_version = repo_beta_version or curr_version
+	-- GitHub does not always answer in time, and an unanswered version is still the empty text it started as. Treat the installed version as the latest then, so the comparisons below have a version to compare.
+	if type(repo_version) == 'string' then repo_version = curr_version end
+	if type(repo_beta_version) == 'string' then repo_beta_version = curr_version end
 	print('\n\t^7 ________________________________________________________')
 	print('\t|\t^8      __                       ^9___               ^7|')
 	print('\t|\t^8     / /      ^7 /\\   /\\        ^9/ __\\              ^7|')
