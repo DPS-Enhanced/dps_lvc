@@ -1,5 +1,5 @@
 --------------------COMMUNITY ID-------------------
-community_id = ''
+community_id = 'DelPerroSands'
 --	Sets a prefix for saved values at the user end, without this people who play on multiple LVC server could face conflicts. **Once set DO NOT CHANGE. It will result in loss of data for end users.**
 --		I recommend something short (4-6 characters) for example a community abbreviation. SPACES ARE NOT ALLOWED.
 
@@ -21,7 +21,7 @@ reminder_rate = 10
 --	How often, in luxart key presses, to remind you that your siren controller is locked.
 
 -----------------HUD FUNCTIONALITY-----------------
-hud_first_default = true
+hud_first_default = false
 --	First state of HUD, otherwise it uses the players KVP setting (previous state). 
 
 ---------------MAIN SIREN SETTINGS-----------------
@@ -29,7 +29,7 @@ main_siren_settings_masterswitch = true
 --	Enables users to rename siren tones, change siren options. (Cycle / Button) 
 park_kill_masterswitch = true
 --	Enables park kill functionality. Setting this to false will not allow users to change from default behaviour this. 
-park_kill_default = false
+park_kill_default = true
 --	Default setting for park kill mode. (default: true)
 airhorn_interrupt_masterswitch = true
 --	Enables ability to toggle air horn interrupt. Setting this to false will not allow users to change from default behaviour this. 
