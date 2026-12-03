@@ -200,74 +200,11 @@ SIRENS = {
 -- Which tones a vehicle has. The key is the vehicle's game name from its vehicles.meta, not its
 -- spawn name. The first tone is the horn. A vehicle not listed here gets DEFAULT.
 SIREN_ASSIGNMENTS = {
-	['DEFAULT'] = { 15, 16, 17, 18, 19, 20 },
-
-	-- LSPD
-	['POLICE'] = { 15, 16, 17, 18, 19, 20 },
-	['POLICE2'] = { 15, 16, 17, 18, 19, 20 },
-	['POLICE3'] = { 15, 16, 17, 18, 19, 20 },
-	['POLICE4'] = { 15, 16, 17, 18, 19, 20 },
-	['POLICET'] = { 15, 16, 17, 18, 19, 20 },
-	['GBPOLSTD'] = { 15, 16, 17, 18, 19, 20 },
-	['GBPOLESP'] = { 15, 16, 17, 18, 19, 20 },
-	['GBPOLEON'] = { 15, 16, 17, 18, 19, 20 },
-	['GBPOLSOL'] = { 15, 16, 17, 18, 19, 20 },
-	['GBPOLPRP'] = { 15, 16, 17, 18, 19, 20 },
-	['POLSTANIER'] = { 15, 16, 17, 18, 19, 20 },
-
-	-- BCSO
-	['SHERIFF'] = { 21, 22, 23, 24, 25, 26 },
-	['SHERIFF2'] = { 21, 22, 23, 24, 25, 26 },
-	['GBPOLSCT'] = { 21, 22, 23, 24, 25, 26 },
-	['GBPOLMOJAVE'] = { 21, 22, 23, 24, 25, 26 },
-	['GBPOLGRES'] = { 21, 22, 23, 24, 25, 26 },
-	['GBPOLBHF'] = { 21, 22, 23, 24, 25, 26 },
-	['POLBSTX'] = { 21, 22, 23, 24, 25, 26 },
-
-	-- State troopers
-	['GBPOLDOMGSX'] = { 27, 28, 29, 30, 31, 32 },
-	['GBPOLTURGT'] = { 27, 28, 29, 30, 31, 32 },
-	['GBPOLRSX'] = { 27, 28, 29, 30, 31, 32 },
-	['GBPOLS2R'] = { 27, 28, 29, 30, 31, 32 },
-	['POLTAHOMAGT'] = { 27, 28, 29, 30, 31, 32 },
-	['Vapid Scout'] = { 27, 28, 29, 30, 31, 32 },
-	['POLICEB'] = { 33, 34, 35, 36, 37, 38 },
-
-	-- FIB and unmarked
-	['FBI'] = { 39, 40, 41, 42, 43, 44 },
-	['FBI2'] = { 39, 40, 41, 42, 43, 44 },
-	['GBPOLADM'] = { 39, 40, 41, 42, 43, 44 },
-	['GBPOLHEDRA'] = { 39, 40, 41, 42, 43, 44 },
-	['GBPOLIMP'] = { 39, 40, 41, 42, 43, 44 },
-	['GBPOLTER'] = { 39, 40, 41, 42, 43, 44 },
-	['GBECHEPOL'] = { 39, 40, 41, 42, 43, 44 },
-	['GBPOLCLUBXR'] = { 39, 40, 41, 42, 43, 44 },
-
-	-- NOOSE
-	['RIOT'] = { 45, 46, 47, 48, 49, 50 },
-	['RIOT2'] = { 45, 46, 47, 48, 49, 50 },
-
-	-- Pursuit and specialty cars
-	['POLARGENTO'] = { 51, 52, 53, 54, 55, 56 },
-	['POLBANSHEES'] = { 51, 52, 53, 54, 55, 56 },
-	['POLCOMETCL'] = { 51, 52, 53, 54, 55, 56 },
-	['POLSTRLGHT'] = { 51, 52, 53, 54, 55, 56 },
-	['POLTR3S'] = { 51, 52, 53, 54, 55, 56 },
-	['GBPOLSNT'] = { 51, 52, 53, 54, 55, 56 },
-
-	-- Fire
-	['FIRETRUK'] = { 57, 58, 59, 60, 61, 62 },
-	['FIREVOYAGER'] = { 57, 58, 59, 60, 61, 62 },
-	['TILLER'] = { 57, 58, 59, 60, 61, 62 },
-	['tillertrailer'] = { 57, 58, 59, 60, 61, 62 },
-	['pbus'] = { 57, 58, 59, 60, 61, 62 },
-
-	-- Medical
-	['AMBULAN'] = { 63, 64, 65, 66, 67, 68 },
-	['LGUARD'] = { 63, 64, 65, 66, 67, 68 },
-	['BISONAMB'] = { 63, 64, 65, 66, 67, 68 },
-	['GBEMSESP'] = { 63, 64, 65, 66, 67, 68 },
-	['GBEMSSTD'] = { 63, 64, 65, 66, 67, 68 },
-	['2vd_vsandking'] = { 63, 64, 65, 66, 67, 68 },
-	['evajv'] = { 63, 64, 65, 66, 67, 68 },
+	-- Every vehicle runs the game's own tones for now. The department sets above are in the sound
+	-- pack as spoken stand-ins, a voice saying the tone's name, until real siren recordings are put
+	-- into its sound files. Give a vehicle a department set only once that set has real sound.
+	['DEFAULT'] = { 1, 2, 3, 4 },
+	['FIRETRUK'] = { 12, 13, 14, 11 },
+	['AMBULAN'] = { 1, 2, 3, 4, 11 },
+	['LGUARD'] = { 1, 2, 3, 4, 11 },
 }
