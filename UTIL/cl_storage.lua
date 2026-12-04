@@ -241,9 +241,10 @@ function STORAGE:LoadSettings(profile_name)
 						park_kill 				= profile_save_data.park_kill
 						local tone_options = json.decode(profile_save_data.tone_options)
 							if tone_options ~= nil then
-								for tone_id, option in pairs(tone_options) do
-									tone_id = tonumber(tone_id)
-									option = tonumber(option)
+								-- Lua 5.5: a loop's own variable cannot be assigned to, so the numbers get their own names.
+								for saved_id, saved_option in pairs(tone_options) do
+									local tone_id = tonumber(saved_id)
+									local option = tonumber(saved_option)
 									if SIRENS[tone_id] ~= nil then
 										UTIL:SetToneOption(tone_id, option)
 									end
