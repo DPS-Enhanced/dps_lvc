@@ -3,7 +3,7 @@
 fx_version 'adamant'
 games { 'gta5' }
 
-author 'TrevorBarns w/ credits see GitHub'
+author 'DPS Enhanced'
 description 'A siren / emergency lights controller for FiveM.'
 
 version '3.2.9'			-- Readonly version of currently installed version.
